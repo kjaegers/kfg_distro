@@ -1,2 +1,3 @@
 # kfg_distro
-.APK file distribution for Kurt's Free Games
+
+This github page is for the distribution of .APK files for my Kurt's Free Games Android project.
